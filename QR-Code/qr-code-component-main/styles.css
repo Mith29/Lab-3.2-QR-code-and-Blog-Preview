@@ -1,0 +1,44 @@
+/* .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); } */
+    @import url('https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Outfit:wght@100..900&display=swap');
+body {
+        background-color: hsl(212, 45%, 89%);
+        font-family: "Barlow Semi Condensed", sans-serif;
+        font-size: 15px;
+        
+    } 
+main {
+    display: flex;
+  height: 120vh;
+  justify-content: center;
+  align-items: center;
+}
+.container {
+ padding: 12px;
+ border-radius: 10px;
+  width: 300px;
+  background-color: hsl(0, 0%, 100%);
+  align-items: center;
+}
+
+.qr-container img{
+  width: 100%;
+   border-radius: 8px;
+}
+.text-container p:first-of-type {
+  color: black;
+  font-size: 20px;
+  font-weight: 700;
+  text-align: center;
+
+}
+.text-container p:last-of-type {
+  font-weight: 400;
+  text-align: center;
+  color: #555555;
+  font-size: 15px;
+}
+
+@media screen {
+  
+}
