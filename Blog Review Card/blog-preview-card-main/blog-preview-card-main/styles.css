@@ -50,3 +50,7 @@ main {
 .description {
     color: #555;
 }
+.title:hover {
+    color:hsl(47, 88%, 63%);
+
+}
